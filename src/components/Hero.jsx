@@ -150,7 +150,7 @@ export default function Hero() {
           </button>
 
           {/* Nav Links in Center (Desktop) */}
-          <nav className="hidden md:flex items-center gap-6 lg:gap-8 text-xs sm:text-sm font-medium">
+          <nav className="hidden md:flex items-center gap-6 lg:gap-8 text-xs sm:text-sm font-semibold">
             {HERO_NAV_ITEMS.map(({ id, label }, idx) => (
               <button
                 key={id}
@@ -167,7 +167,7 @@ export default function Hero() {
           <button
             onClick={() => scrollTo('contact')}
             id="hero-top-hire-me"
-            className="btn btn-primary text-xs sm:text-sm px-5 sm:px-6 py-2 sm:py-2.5 rounded-xl font-semibold transition-all shadow-md hover:scale-105"
+            className="btn btn-primary text-xs sm:text-sm px-5 sm:px-6 py-2 sm:py-2.5 rounded-xl font-bold transition-all shadow-md hover:scale-105"
           >
             Hire Me
           </button>
@@ -181,7 +181,7 @@ export default function Hero() {
 
             {/* Introduction & Name */}
             <div>
-              <p className="text-sm sm:text-base font-normal text-slate-400 mb-1 tracking-wide">
+              <p className="text-sm sm:text-base font-medium text-slate-400 mb-1 tracking-wide">
                 Hi I am
               </p>
               <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-white tracking-wide">
@@ -191,7 +191,7 @@ export default function Hero() {
 
             {/* Main Title Heading */}
             <h1
-              className="text-3xl sm:text-4xl md:text-5xl lg:text-[3.25rem] xl:text-[3.65rem] font-bold leading-[1.12] tracking-tight"
+              className="text-3xl sm:text-4xl md:text-5xl lg:text-[3.25rem] xl:text-[3.65rem] font-extrabold leading-[1.12] tracking-tight"
               style={{
                 fontFamily: 'var(--font-display)',
                 color: 'var(--accent-bright)',
@@ -205,14 +205,14 @@ export default function Hero() {
               <button
                 onClick={() => scrollTo('contact')}
                 id="hero-hire-me"
-                className="btn btn-primary px-6 sm:px-7 py-2.5 sm:py-3 rounded-xl text-xs sm:text-sm font-semibold shadow-lg shadow-[rgba(46,124,134,0.3)] hover:scale-105 transition-all"
+                className="btn btn-primary px-6 sm:px-7 py-2.5 sm:py-3 rounded-xl text-xs sm:text-sm font-bold shadow-lg shadow-[rgba(46,124,134,0.3)] hover:scale-105 transition-all"
               >
                 Hire Me
               </button>
               <button
                 onClick={() => scrollTo('projects')}
                 id="hero-view-projects"
-                className="btn btn-secondary px-6 sm:px-7 py-2.5 sm:py-3 rounded-xl text-xs sm:text-sm font-semibold border border-white/15 text-white hover:border-[var(--accent-bright)] hover:text-[var(--accent-bright)] hover:bg-white/[0.04] transition-all"
+                className="btn btn-secondary px-6 sm:px-7 py-2.5 sm:py-3 rounded-xl text-xs sm:text-sm font-bold border border-white/15 text-white hover:border-[var(--accent-bright)] hover:text-[var(--accent-bright)] hover:bg-white/[0.04] transition-all"
               >
                 View Projects
               </button>

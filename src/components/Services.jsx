@@ -78,7 +78,7 @@ export default function Services() {
                   {/* Content */}
                   <div className="flex flex-col gap-2">
                     <h3
-                      className="text-lg sm:text-xl font-semibold"
+                      className="text-lg sm:text-xl font-bold"
                       style={{ fontFamily: 'var(--font-display)' }}
                     >
                       {s.title}

@@ -52,7 +52,7 @@ function QuickContact() {
   const { whatsapp, email, github, linkedin, phone } = portfolioData;
   const items = [
     {
-      id: 'about-wa', label: 'WhatsApp', href: whatsapp,
+      id: 'about-wa', label: 'WhatsApp', sub: 'Chat on WhatsApp', href: whatsapp,
       color: '#22c55e', bg: 'rgba(34,197,94,0.08)', border: 'rgba(34,197,94,0.22)',
       icon: (
         <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
@@ -98,7 +98,7 @@ function QuickContact() {
           key={id} id={id} href={href}
           target={href.startsWith('mailto') || href.startsWith('tel') ? undefined : '_blank'}
           rel={href.startsWith('mailto') || href.startsWith('tel') ? undefined : 'noopener noreferrer'}
-          className="flex items-center gap-3 px-3.5 py-2.5 rounded-xl transition-all duration-200 hover:-translate-y-0.5"
+          className="flex items-center gap-3 px-3.5 py-2.5 min-h-[56px] h-full rounded-xl transition-all duration-200 hover:-translate-y-0.5"
           style={{ background: bg, border: `1px solid ${border}`, color }}
         >
           <span className="flex-shrink-0">{icon}</span>
@@ -163,7 +163,7 @@ export default function About() {
               </div>
               <div>
                 <p className="text-[0.62rem] font-bold uppercase tracking-widest mb-0.5" style={{ color: 'var(--text-muted)' }}>About Me</p>
-                <h3 className="text-base sm:text-lg font-semibold" style={{ fontFamily: 'var(--font-display)' }}>{portfolioData.name}</h3>
+                <h3 className="text-base sm:text-lg font-bold" style={{ fontFamily: 'var(--font-display)' }}>{portfolioData.name}</h3>
               </div>
             </div>
             <div className="flex flex-col gap-3.5 text-sm leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
@@ -189,7 +189,7 @@ export default function About() {
                 <SchoolIcon />
               </div>
               <p className="text-[0.62rem] font-bold uppercase tracking-widest mb-2" style={{ color: 'var(--text-muted)' }}>Education</p>
-              <h3 className="text-base sm:text-lg font-semibold mb-1" style={{ fontFamily: 'var(--font-display)' }}>
+              <h3 className="text-base sm:text-lg font-bold mb-1" style={{ fontFamily: 'var(--font-display)' }}>
                 {portfolioData.degree}
               </h3>
               <p className="text-sm mb-0.5" style={{ color: 'var(--text-secondary)' }}>
@@ -224,7 +224,7 @@ export default function About() {
               </div>
               <div>
                 <p className="text-[0.62rem] font-bold uppercase tracking-widest mb-0.5" style={{ color: 'var(--text-muted)' }}>Skills</p>
-                <h3 className="text-base sm:text-lg font-semibold" style={{ fontFamily: 'var(--font-display)' }}>Core Stack</h3>
+                <h3 className="text-base sm:text-lg font-bold" style={{ fontFamily: 'var(--font-display)' }}>Core Stack</h3>
               </div>
             </div>
             <div className="flex flex-col gap-3.5">
@@ -254,7 +254,7 @@ export default function About() {
               </div>
               <div>
                 <p className="text-[0.62rem] font-bold uppercase tracking-widest mb-0.5" style={{ color: 'var(--text-muted)' }}>Get in Touch</p>
-                <h3 className="text-base sm:text-lg font-semibold" style={{ fontFamily: 'var(--font-display)' }}>Quick Connect</h3>
+                <h3 className="text-base sm:text-lg font-bold" style={{ fontFamily: 'var(--font-display)' }}>Quick Connect</h3>
               </div>
             </div>
             <QuickContact />
