@@ -97,7 +97,7 @@ export default function FeaturedProjects() {
                     href={p.live}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex items-center gap-2 px-4 py-2 rounded-full text-xs font-bold transition-all duration-200 hover:scale-105 shadow-lg"
+                    className="flex items-center gap-2 px-4 py-2 rounded-full text-xs font-semibold transition-all duration-200 hover:scale-105 shadow-lg"
                     style={{ background: 'var(--accent)', color: '#0a0a0a' }}
                     onClick={(e) => e.stopPropagation()}
                   >
@@ -107,7 +107,7 @@ export default function FeaturedProjects() {
                     href={p.github}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex items-center gap-2 px-4 py-2 rounded-full text-xs font-bold transition-all duration-200 hover:scale-105 shadow-lg"
+                    className="flex items-center gap-2 px-4 py-2 rounded-full text-xs font-semibold transition-all duration-200 hover:scale-105 shadow-lg"
                     style={{
                       background: 'rgba(255,255,255,0.1)',
                       border: '1px solid rgba(255,255,255,0.2)',
@@ -141,7 +141,7 @@ export default function FeaturedProjects() {
               >
                 <div className="flex flex-col gap-2.5">
                   <h3
-                    className="text-lg sm:text-xl font-bold group-hover:text-[var(--accent-bright)] transition-colors duration-300"
+                    className="text-lg sm:text-xl font-semibold group-hover:text-[var(--accent-bright)] transition-colors duration-300"
                     style={{ fontFamily: 'var(--font-display)', color: 'var(--text-primary)' }}
                   >
                     {p.title}

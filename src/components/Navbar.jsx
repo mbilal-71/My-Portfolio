@@ -207,7 +207,7 @@ export default function Navbar() {
                 {icon}
               </span>
               <span
-                className="text-[0.6rem] sm:text-[0.66rem] font-semibold tracking-wide hidden sm:block whitespace-nowrap"
+                className="text-[0.6rem] sm:text-[0.66rem] font-medium tracking-wide hidden sm:block whitespace-nowrap"
                 style={{ color: isActive ? 'var(--accent)' : 'var(--text-muted)' }}
               >
                 {label}

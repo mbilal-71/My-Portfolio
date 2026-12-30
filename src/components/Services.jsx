@@ -5,39 +5,6 @@ import { services } from '../data/services';
 
 gsap.registerPlugin(ScrollTrigger);
 
-/* ── Service icons ─────────────────────────────────────── */
-const ServiceIcons = {
-  frontend: (
-    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-      <rect x="2" y="3" width="20" height="14" rx="2" ry="2" />
-      <line x1="8" y1="21" x2="16" y2="21" /><line x1="12" y1="17" x2="12" y2="21" />
-    </svg>
-  ),
-  backend: (
-    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-      <ellipse cx="12" cy="5" rx="9" ry="3" />
-      <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3" /><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
-    </svg>
-  ),
-  design: (
-    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-      <path d="M12 2a10 10 0 0 0-10 10c0 5.523 4.477 10 10 10a1.5 1.5 0 0 0 1.5-1.5c0-.4-.15-.77-.42-1.04-.26-.27-.43-.64-.43-1.05 0-.83.67-1.5 1.5-1.5h1.92c3.55 0 6.43-2.88 6.43-6.43C22 6.48 17.52 2 12 2z" />
-      <circle cx="7.5" cy="10.5" r="1.5" fill="currentColor" />
-      <circle cx="12" cy="7.5" r="1.5" fill="currentColor" />
-      <circle cx="16.5" cy="10.5" r="1.5" fill="currentColor" />
-    </svg>
-  ),
-  ai: (
-    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-      <path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z" />
-      <path d="M5 3v4" />
-      <path d="M19 17v4" />
-      <path d="M3 5h4" />
-      <path d="M17 19h4" />
-    </svg>
-  ),
-};
-
 /* ── Card accent colors per service ───────────────────── */
 const serviceColors = {
   frontend: { color: '#3cdefb', bg: 'rgba(60,222,251,0.08)', border: 'rgba(60,222,251,0.22)' },
@@ -96,7 +63,6 @@ export default function Services() {
         <div className="svc-grid grid grid-cols-1 sm:grid-cols-2 gap-6 lg:gap-8 items-stretch">
           {services.map((s, i) => {
             const { color, bg, border } = serviceColors[s.icon] || cardColors[i] || cardColors[0];
-            const Icon = ServiceIcons[s.icon];
             return (
               <div
                 key={s.id}
@@ -109,18 +75,10 @@ export default function Services() {
                 />
 
                 <div className="flex flex-col gap-4">
-                  {/* Icon */}
-                  <div
-                    className="w-12 h-12 rounded-xl flex items-center justify-center transition-all duration-300 group-hover:scale-110 group-hover:rotate-[-4deg] flex-shrink-0"
-                    style={{ background: bg, border: `1px solid ${border}`, color }}
-                  >
-                    {Icon}
-                  </div>
-
                   {/* Content */}
                   <div className="flex flex-col gap-2">
                     <h3
-                      className="text-lg sm:text-xl font-bold"
+                      className="text-lg sm:text-xl font-semibold"
                       style={{ fontFamily: 'var(--font-display)' }}
                     >
                       {s.title}
